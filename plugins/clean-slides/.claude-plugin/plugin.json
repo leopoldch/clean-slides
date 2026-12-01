@@ -1,0 +1,8 @@
+{
+  "name": "clean-slides",
+  "version": "1.0.0",
+  "description": "Clean, minimal Google Slides decks: one message and one visual per slide, native charts, LaTeX equations.",
+  "author": {
+    "name": "leopoldch"
+  }
+}

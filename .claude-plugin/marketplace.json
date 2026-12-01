@@ -1,0 +1,16 @@
+{
+  "name": "clean-slides",
+  "owner": {
+    "name": "leopoldch"
+  },
+  "metadata": {
+    "description": "Clean, minimal Google Slides decks for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "clean-slides",
+      "source": "./plugins/clean-slides",
+      "description": "Clean, minimal Google Slides decks: one message and one visual per slide, native charts, LaTeX equations."
+    }
+  ]
+}
