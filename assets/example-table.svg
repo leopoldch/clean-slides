@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0.5" y="0.5" width="959" height="539" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <text x="42.2" y="68.2" font-size="37.3" fill="#111111" text-anchor="start">Hypotheses</text>
+  <text x="42.2" y="114.2" font-size="22.7" fill="#111111" text-anchor="start" font-weight="bold">Two hypotheses hold, one is refuted</text>
+  <text x="42.2" y="494.4" font-size="13.3" fill="#5F6975" text-anchor="start">Status after run 4. Illustrative data.</text>
+  <rect x="32.6" y="163.2" width="403.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="44.2" y="196.1" font-size="18.7" fill="#111111" text-anchor="start" font-weight="bold">Hypothesis</text>
+  <rect x="435.8" y="163.2" width="163.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="447.4" y="196.1" font-size="18.7" fill="#111111" text-anchor="start" font-weight="bold">Status</text>
+  <rect x="599.0" y="163.2" width="326.4" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="610.6" y="196.1" font-size="18.7" fill="#111111" text-anchor="start" font-weight="bold">Evidence</text>
+  <rect x="32.6" y="216.0" width="403.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="44.2" y="248.9" font-size="18.7" fill="#111111" text-anchor="start" font-weight="bold">Caching helps hot keys most</text>
+  <rect x="435.8" y="216.0" width="163.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="447.4" y="248.9" font-size="18.7" fill="#1B7F4B" text-anchor="start" font-weight="bold">Confirmed</text>
+  <rect x="599.0" y="216.0" width="326.4" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="610.6" y="248.9" font-size="18.7" fill="#111111" text-anchor="start">−58 % on the top 1 % of keys</text>
+  <rect x="32.6" y="268.8" width="403.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="44.2" y="301.7" font-size="18.7" fill="#111111" text-anchor="start" font-weight="bold">Bigger cache, better hit rate</text>
+  <rect x="435.8" y="268.8" width="163.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="447.4" y="301.7" font-size="18.7" fill="#B45309" text-anchor="start" font-weight="bold">Refuted</text>
+  <rect x="599.0" y="268.8" width="326.4" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="610.6" y="301.7" font-size="18.7" fill="#111111" text-anchor="start">Flat above 2 GB</text>
+  <rect x="32.6" y="321.6" width="403.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="44.2" y="354.5" font-size="18.7" fill="#111111" text-anchor="start" font-weight="bold">Eviction policy matters</text>
+  <rect x="435.8" y="321.6" width="163.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="447.4" y="354.5" font-size="18.7" fill="#1B7F4B" text-anchor="start" font-weight="bold">Confirmed</text>
+  <rect x="599.0" y="321.6" width="326.4" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="610.6" y="354.5" font-size="18.7" fill="#111111" text-anchor="start">LFU beats LRU by 9 %</text>
+  <rect x="32.6" y="374.4" width="403.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="44.2" y="407.3" font-size="18.7" fill="#111111" text-anchor="start" font-weight="bold">Compression pays off</text>
+  <rect x="435.8" y="374.4" width="163.2" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="447.4" y="407.3" font-size="18.7" fill="#5F6975" text-anchor="start" font-weight="bold">Not tested</text>
+  <rect x="599.0" y="374.4" width="326.4" height="52.8" fill="none" stroke="#B8B8B8" stroke-width="0.75"/>
+  <text x="610.6" y="407.3" font-size="18.7" fill="#111111" text-anchor="start">Planned for run 5</text>
+</svg>

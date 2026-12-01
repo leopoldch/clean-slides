@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0.5" y="0.5" width="959" height="539" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <text x="42.2" y="68.2" font-size="37.3" fill="#111111" text-anchor="start">Latency</text>
+  <text x="42.2" y="114.2" font-size="22.7" fill="#111111" text-anchor="start" font-weight="bold">The new cache cuts p95 latency by 41 %</text>
+  <text x="42.2" y="140.5" font-size="17.3" fill="#4B5563" text-anchor="start">Why: profiling showed 60 % of request time spent in repeated database reads</text>
+  <text x="42.2" y="494.4" font-size="13.3" fill="#5F6975" text-anchor="start">Load test, 10k req/s, median of 5 runs. Illustrative data.</text>
+  <text x="42.2" y="175.4" font-size="20.0" fill="#5F6975" text-anchor="start">p95 latency (ms)</text>
+  <text x="189.1" y="232.1" font-size="18.7" fill="#111111" text-anchor="end">No cache</text>
+  <rect x="208.3" y="208.3" width="591.5" height="34.6" fill="#9AA3AD"/>
+  <text x="811.4" y="232.1" font-size="18.7" fill="#4B5563" text-anchor="start" font-weight="bold">212 ms</text>
+  <text x="189.1" y="289.7" font-size="18.7" fill="#111111" text-anchor="end">LRU (stdlib)</text>
+  <rect x="208.3" y="265.9" width="468.8" height="34.6" fill="#4B5563"/>
+  <text x="688.6" y="289.7" font-size="18.7" fill="#4B5563" text-anchor="start" font-weight="bold">168 ms</text>
+  <text x="189.1" y="347.3" font-size="18.7" fill="#111111" text-anchor="end">Redis</text>
+  <rect x="208.3" y="323.5" width="421.3" height="34.6" fill="#4B5563"/>
+  <text x="641.2" y="347.3" font-size="18.7" fill="#4B5563" text-anchor="start" font-weight="bold">151 ms</text>
+  <text x="189.1" y="404.9" font-size="18.7" fill="#111111" text-anchor="end" font-weight="bold">Our cache</text>
+  <rect x="208.3" y="381.1" width="348.8" height="34.6" fill="#2A5FA8"/>
+  <text x="568.6" y="404.9" font-size="18.7" fill="#2A5FA8" text-anchor="start" font-weight="bold">125 ms</text>
+</svg>

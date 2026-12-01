@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Arial, Helvetica, sans-serif">
+  <rect x="0.5" y="0.5" width="959" height="539" fill="#FFFFFF" stroke="#D1D5DB"/>
+  <text x="42.2" y="68.2" font-size="37.3" fill="#111111" text-anchor="start">Training</text>
+  <text x="42.2" y="114.2" font-size="22.7" fill="#111111" text-anchor="start" font-weight="bold">Model B reaches the baseline's error 3× sooner</text>
+  <text x="42.2" y="140.5" font-size="17.3" fill="#4B5563" text-anchor="start">Why: the warm-up schedule was the bottleneck in the last run</text>
+  <text x="42.2" y="494.4" font-size="13.3" fill="#5F6975" text-anchor="start">Validation set, 3 seeds, mean. Illustrative data.</text>
+  <line x1="96.0" y1="417.6" x2="777.6" y2="417.6" stroke="#E5E7EB" stroke-width="1.0"/>
+  <text x="91.2" y="423.2" font-size="16.0" fill="#5F6975" text-anchor="end">0 %</text>
+  <line x1="96.0" y1="355.2" x2="777.6" y2="355.2" stroke="#E5E7EB" stroke-width="1.0"/>
+  <text x="91.2" y="360.8" font-size="16.0" fill="#5F6975" text-anchor="end">10 %</text>
+  <line x1="96.0" y1="292.8" x2="777.6" y2="292.8" stroke="#E5E7EB" stroke-width="1.0"/>
+  <text x="91.2" y="298.4" font-size="16.0" fill="#5F6975" text-anchor="end">20 %</text>
+  <line x1="96.0" y1="230.4" x2="777.6" y2="230.4" stroke="#E5E7EB" stroke-width="1.0"/>
+  <text x="91.2" y="236.0" font-size="16.0" fill="#5F6975" text-anchor="end">30 %</text>
+  <line x1="96.0" y1="168.0" x2="777.6" y2="168.0" stroke="#E5E7EB" stroke-width="1.0"/>
+  <text x="91.2" y="173.6" font-size="16.0" fill="#5F6975" text-anchor="end">40 %</text>
+  <text x="105.6" y="443.5" font-size="16.0" fill="#5F6975" text-anchor="middle">0</text>
+  <text x="238.1" y="443.5" font-size="16.0" fill="#5F6975" text-anchor="middle">10</text>
+  <text x="370.6" y="443.5" font-size="16.0" fill="#5F6975" text-anchor="middle">20</text>
+  <text x="503.0" y="443.5" font-size="16.0" fill="#5F6975" text-anchor="middle">30</text>
+  <text x="635.5" y="443.5" font-size="16.0" fill="#5F6975" text-anchor="middle">40</text>
+  <text x="768.0" y="443.5" font-size="16.0" fill="#5F6975" text-anchor="middle">50</text>
+  <text x="436.8" y="470.4" font-size="16.0" fill="#5F6975" text-anchor="middle">Epochs</text>
+  <line x1="96.0" y1="305.3" x2="777.6" y2="305.3" stroke="#4B5563" stroke-width="1.7" stroke-dasharray="6 4"/>
+  <text x="787.2" y="310.9" font-size="16.0" fill="#4B5563" text-anchor="start">baseline 18 %</text>
+  <line x1="105.6" y1="180.5" x2="238.1" y2="286.6" stroke="#2A5FA8" stroke-width="3.0"/>
+  <line x1="238.1" y1="286.6" x2="370.6" y2="330.2" stroke="#2A5FA8" stroke-width="3.0"/>
+  <line x1="370.6" y1="330.2" x2="503.0" y2="349.0" stroke="#2A5FA8" stroke-width="3.0"/>
+  <line x1="503.0" y1="349.0" x2="635.5" y2="355.2" stroke="#2A5FA8" stroke-width="3.0"/>
+  <line x1="635.5" y1="355.2" x2="768.0" y2="358.3" stroke="#2A5FA8" stroke-width="3.0"/>
+  <circle cx="105.6" cy="180.5" r="6.7" fill="#2A5FA8"/>
+  <circle cx="238.1" cy="286.6" r="6.7" fill="#2A5FA8"/>
+  <circle cx="370.6" cy="330.2" r="6.7" fill="#2A5FA8"/>
+  <circle cx="503.0" cy="349.0" r="6.7" fill="#2A5FA8"/>
+  <circle cx="635.5" cy="355.2" r="6.7" fill="#2A5FA8"/>
+  <circle cx="768.0" cy="358.3" r="6.7" fill="#2A5FA8"/>
+  <text x="139.2" y="188.2" font-size="17.3" fill="#2A5FA8" text-anchor="middle" font-weight="bold">38 %</text>
+  <text x="370.6" y="361.0" font-size="17.3" fill="#2A5FA8" text-anchor="middle" font-weight="bold">14 %</text>
+  <text x="768.0" y="343.9" font-size="17.3" fill="#2A5FA8" text-anchor="middle" font-weight="bold">9.5 %</text>
+</svg>
